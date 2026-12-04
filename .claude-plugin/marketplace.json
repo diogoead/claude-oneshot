@@ -1,0 +1,14 @@
+{
+  "name": "oneshot",
+  "description": "Marketplace do plugin oneshot.",
+  "owner": {
+    "name": "diogoead"
+  },
+  "plugins": [
+    {
+      "name": "oneshot",
+      "source": "./",
+      "description": "Mantém o ONESHOT.md na raiz do repositório com o prompt que reúne a intenção do usuário para reconstruir o projeto."
+    }
+  ]
+}
