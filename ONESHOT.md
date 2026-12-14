@@ -15,7 +15,11 @@ necessário para reconstruir o projeto:
   do agente ou detalhes circunstanciais. Reaproveitado do zero, o prompt pode
   gerar uma implementação diferente, e tudo bem.
 - Não deixa de fora requisitos nem detalhes técnicos mencionados
-  explicitamente.
+  explicitamente, mas só inclui o que não se deriva do que já está no arquivo.
+- Não faz referência a itens de arquivos gerados no projeto (ex.: "passo 1" do
+  plano), que seriam diferentes em uma reconstrução. Se o usuário pede um passo
+  de um plano ou especificação, entra apenas a ideia geral dele, sem detalhes de
+  implementação, e somente se necessário.
 - Reescreve os pedidos com boa redação, simples e objetiva, sem redundância.
 - Perguntas e respostas das sessões vão ao final, numa seção `Definições`, como
   lista simples: `- Pergunta: Resposta`.
