@@ -32,4 +32,8 @@ A skill roda antes de cada commit, para que o `ONESHOT.md` atualizado entre no
 próprio commit.
 
 Este repositório segue a própria skill e tem um README mínimo, sem repetir o
-que já está nos outros arquivos.
+que já está nos outros arquivos. O README tem duas seções
+independentes: "Instalação por prompt", com um bloco de código contendo o prompt
+para instalar o plugin em um projeto a partir do repositório oficial, só com o
+que o agente não inferiria sozinho e um lembrete do reload; e "Instalação
+manual", com os comandos a executar.
