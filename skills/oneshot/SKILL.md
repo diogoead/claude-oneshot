@@ -57,9 +57,11 @@ cursos", e não "Implemente o passo 4 do plano".
   se enrola ao explicar um requisito; registre o que ele quis dizer.
 - Use o idioma em que o projeto está sendo construído. Se o usuário pediu um
   idioma específico para os arquivos do projeto (ex.: README), use esse idioma.
-- Perguntas feitas ao usuário e suas respostas vão ao final, numa seção
-  `## Definições`, como lista simples: `- Pergunta: Resposta`. Sem perguntas e
-  respostas, omita a seção.
+- O que o usuário definiu ao responder perguntas vai ao final, numa seção
+  `## Definições`, como lista simples de sentenças normais, afirmativas ou
+  negativas, que se entendam sem a pergunta. Ex.: "O sistema funciona por
+  completo sem IA. IA é opcional.", e não "O sistema funciona por completo sem
+  IA?: Sim, IA é opcional.". Sem definições, omita a seção.
 - Se uma sessão contradiz decisões anteriores, reescreva o arquivo (prompt e
   definições) para que a última versão do prompt gere a última versão do
   repositório. Não acumule histórico.

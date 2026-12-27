@@ -21,8 +21,9 @@ necessário para reconstruir o projeto:
   de um plano ou especificação, entra apenas a ideia geral dele, sem detalhes de
   implementação, e somente se necessário.
 - Reescreve os pedidos com boa redação, simples e objetiva, sem redundância.
-- Perguntas e respostas das sessões vão ao final, numa seção `Definições`, como
-  lista simples: `- Pergunta: Resposta`.
+- As respostas do usuário a perguntas das sessões vão ao final, numa seção
+  `Definições`, como lista simples de sentenças normais, na afirmativa ou
+  negativa, e não no formato de pergunta e resposta.
 - Se novas sessões contradizem decisões anteriores, reescreve o arquivo para
   que a última versão do prompt gere a última versão do repositório.
 - Usa o idioma em que o projeto é construído; se for pedido um idioma
